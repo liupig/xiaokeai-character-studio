@@ -20,4 +20,4 @@ description: 按参考图从零制作或精修可实时使用的 3D 角色，完
 
 - [Blender 四视图脚本](scripts/review_blend.py)用于比较网格比例。细发丝、透明层和面料反射用最终渲染检查。
 - [PMX ZIP 审计](scripts/audit_pmx_zip.py)检查单角色包、材质依赖和已声明的小可爱发丝数据。实际画面、动作与导入行为另在宿主验证。
-- [小可爱原角色案例](references/xiaokeai-case.md)记录玉兰衣装和既有底模的制作条件。[大肥鱼案例](references/whale-maid-case.md)记录在该底模上改造的决定、撤回原因和修后的验收证据。两个案例的造型、素材、骨名和数值仅用于复盘。
+- [小可爱案例](references/xiaokeai-case.md)记录玉兰衣装、舞台物理和材质验收。[大肥鱼案例](references/whale-maid-case.md)记录造型返工、版本回退和动作复测。两个案例的造型、素材、骨名和数值仅用于复盘。
