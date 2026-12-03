@@ -1,0 +1,4 @@
+interface:
+  display_name: "参考图到 3D 角色"
+  short_description: "从单图或多视图建模、制作材质与绑定，到目标程序实测和成品交付"
+  default_prompt: "用 $xiaokeai-character-studio 按参考图制作完整的 3D 角色，验证外观和动作，交付可编辑工程与可导入的模型包。"
